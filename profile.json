@@ -1,8 +1,8 @@
 {
   "version": 1,
   "login": "kosianot",
-  "seed": "#C2AED5",
-  "seedFromAvatar": false,
+  "seed": "#4285F4",
+  "seedFromAvatar": true,
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
